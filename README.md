@@ -1,30 +1,29 @@
-<h2 align="center">jgs</h2>
+# Anxo · @jgs
 
-<p align="center">
-  Building observability and robustness systems for intelligent infrastructure.
-</p>
+I’m a fourth-year Intelligent Systems Engineering student in Spain. I build computer vision tools for strength training and study how AI systems behave when the evidence is incomplete.
+
+[Portfolio](https://jgsops.dev)　·　[AI Safety Visuals](https://github.com/jgs/ai-safety-visuals)　·　[BarPath AI](https://github.com/jgs/barpath-ai)　·　[Kushan coin study](https://github.com/jgs/kushan-coins-khyber-32)
+
+## What can a photograph tell us?
+
+[![The Moon and the Sun on Kushan coins. Open the illustrated study.](https://raw.githubusercontent.com/jgs/kushan-coins-khyber-32/main/assets/cover.svg)](https://github.com/jgs/kushan-coins-khyber-32)
+
+Three coins appeared under the same heading in a catalogue. The middle one caught my eye. I used AI to help compare the figures, trace earlier readings and test what happens when part of a coin is hidden. I’ve shared the photographs, measurements and Python checks so others can challenge my reading of Khyber 32.
+
+**[Read the 17-page study](https://github.com/jgs/kushan-coins-khyber-32/blob/main/Kushan-study.pdf)**　·　[Inspect the evidence](https://github.com/jgs/kushan-coins-khyber-32/blob/main/EVIDENCE.md)
+
+## What I build
+
+| Area | Projects |
+|:---|:---|
+| Computer vision | [BarPath AI](https://github.com/jgs/barpath-ai) traces barbell paths through a lift. [Squat Judge](https://github.com/jgs/Squat-Judge) measures movement from calibrated video of squats, bench presses and deadlifts. |
+| Movement analysis | [Gemelo Sentadilla](https://github.com/jgs/gemelo-sentadilla) models the athlete and bar to estimate reps in reserve. [Romtrack](https://github.com/jgs/Romtrack) tracks movement in the browser using on-device pose estimation. |
+| AI safety | [AI Safety Visuals](https://github.com/jgs/ai-safety-visuals) explains model evaluation, monitoring and perception failures with diagrams and references. |
+
+I work mainly with **Python, FastAPI, TypeScript and Next.js**. The code for [my portfolio](https://jgsops.dev) lives in [signalwatch](https://github.com/jgs/signalwatch).
 
 ---
 
-- Working on **AI safety**, **perception robustness**, and **realtime observability**.
-- Building **[SIGNALWATCH](https://jgsops.dev)**: public AI observability for real source monitoring, evaluation visibility, and safety-critical perception.
-- Applying computer vision to strength training with **[BarPath AI](https://github.com/jgs/barpath-ai)**: barbell tracking, trajectory overlays, and repetition analysis.
-- Creating **[AI Safety Visuals](https://github.com/jgs/ai-safety-visuals)**: source-backed explainers on AI safety, evaluation, observability, and perception robustness.
-- Interested in deployment monitoring, temporal robustness, perception failures, and model behavior under real-world uncertainty.
-- Systems stack: TypeScript / Next.js, Python / FastAPI, WebSockets, Computer Vision, Docker, Railway, Vercel.
+*Reality is the final benchmark.*
 
-<p>
-  <a href="https://jgsops.dev">jgsops.dev</a>
-  &nbsp;|&nbsp;
-  <a href="https://github.com/jgs/signalwatch">signalwatch</a>
-  &nbsp;|&nbsp;
-  <a href="https://github.com/jgs/barpath-ai">barpath-ai</a>
-  &nbsp;|&nbsp;
-  <a href="https://github.com/jgs/Squat-Judge">Squat-Judge</a>
-  &nbsp;|&nbsp;
-  <a href="https://github.com/jgs/ai-safety-visuals">ai-safety-visuals</a>
-</p>
-
-![Profile views](https://komarev.com/ghpvc/?username=jgs&label=profile%20views&color=2f3337&style=flat)
-
-**Reality is the final benchmark.**
+![Profile views](https://komarev.com/ghpvc/?username=jgs&label=profile%20views&color=123739&style=flat)
